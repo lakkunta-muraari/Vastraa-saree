@@ -1,7 +1,7 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { FiUser, FiShoppingBag, FiHeart, FiLogOut, FiMapPin, FiEdit } from 'react-icons/fi';
+import { FiShoppingBag, FiHeart, FiLogOut, FiMapPin, FiEdit } from 'react-icons/fi';
 import { useAuth } from '../context/AuthContext';
 import './Profile.css';
 

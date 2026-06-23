@@ -24,11 +24,11 @@ const Footer = () => {
         <div className="instagram-header">
           <span className="inst-eyebrow">Atelier Lifestyle</span>
           <h3>Tales of the Weave on Instagram</h3>
-          <a href="#" className="inst-handle">@vastraa.heritage</a>
+          <a href="https://instagram.com/vastraa.heritage" target="_blank" rel="noopener noreferrer" className="inst-handle">@vastraa.heritage</a>
         </div>
         <div className="instagram-grid-row">
           {instagramGallery.map((item) => (
-            <a key={item.id} href="#" className="instagram-item">
+            <a key={item.id} href="https://instagram.com/vastraa.heritage" target="_blank" rel="noopener noreferrer" className="instagram-item">
               <img src={item.image} alt={`VASTRAA Saree collection ${item.id}`} loading="lazy" />
               <div className="instagram-hover-overlay">
                 <FiInstagram />
@@ -51,9 +51,9 @@ const Footer = () => {
                 The Heritage of Indian Masterpieces. Woven slowly by master weavers to preserve century-old artistic lineages in pure silk and precious zari threads.
               </p>
               <div className="footer-social-row">
-                <a href="#" className="footer-social-btn" aria-label="Instagram"><FiInstagram /></a>
-                <a href="#" className="footer-social-btn" aria-label="Facebook"><FiFacebook /></a>
-                <a href="#" className="footer-social-btn" aria-label="Twitter"><FiTwitter /></a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="footer-social-btn" aria-label="Instagram"><FiInstagram /></a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="footer-social-btn" aria-label="Facebook"><FiFacebook /></a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="footer-social-btn" aria-label="Twitter"><FiTwitter /></a>
               </div>
             </div>
 
@@ -122,11 +122,11 @@ const Footer = () => {
           <div className="bottom-bar-flex">
             <p>© 2026 VASTRAA Heritage. All rights reserved.</p>
             <div className="bottom-bar-links">
-              <a href="#">Privacy Policy</a>
+              <a href="#privacy">Privacy Policy</a>
               <span className="dot-sep">•</span>
-              <a href="#">Terms & Conditions</a>
+              <a href="#terms">Terms & Conditions</a>
               <span className="dot-sep">•</span>
-              <a href="#">Security</a>
+              <a href="#security">Security</a>
             </div>
           </div>
         </div>
