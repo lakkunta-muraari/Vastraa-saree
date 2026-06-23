@@ -1,0 +1,43 @@
+/* Side Background Floral Decorations - Vastraa Luxury Theme */
+
+.side-decorations-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0; /* Behind main page contents but above base body background */
+  overflow: hidden;
+}
+
+.floral-decor-left {
+  position: absolute;
+  left: 0;
+  top: 10vh;
+  width: clamp(80px, 6vw, 120px);
+  height: 80vh;
+  opacity: 0.8;
+  display: flex;
+  align-items: center;
+  transition: opacity 0.5s ease;
+}
+
+.floral-decor-right {
+  position: absolute;
+  right: 0;
+  top: 10vh;
+  width: clamp(80px, 6vw, 120px);
+  height: 80vh;
+  opacity: 0.8;
+  display: flex;
+  align-items: center;
+  transition: opacity 0.5s ease;
+}
+
+/* Hide on mobile/tablet viewports to keep content clean and legible */
+@media (max-width: 1250px) {
+  .side-decorations-container {
+    display: none;
+  }
+}

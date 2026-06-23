@@ -1,0 +1,377 @@
+/* ═══════════════════════════════════════════════════════════════
+   MANIKYA — Luxury Footer Styles
+   ═══════════════════════════════════════════════════════════════ */
+
+.luxury-footer {
+  background: linear-gradient(180deg, #4A1326 0%, #290813 100%);
+  color: var(--bg-ivory);
+  position: relative;
+  overflow: hidden;
+  border-top: 2.5px solid var(--accent-gold);
+}
+
+.footer-bg-mandala {
+  pointer-events: none;
+}
+
+/* ── 1. Instagram Lifestyle Row ────────────────────────────── */
+.footer-instagram-section {
+  padding: 5rem 0 0;
+  border-bottom: 1.5px solid rgba(200, 168, 107, 0.15);
+}
+
+.instagram-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.instagram-header .inst-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent-gold-light);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.instagram-header h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 400;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+
+.instagram-header .inst-handle {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: var(--accent-gold);
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  transition: var(--transition-fast);
+}
+
+.instagram-header .inst-handle:hover {
+  color: var(--accent-gold-lighter);
+}
+
+.instagram-grid-row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  width: 100%;
+}
+
+.instagram-item {
+  position: relative;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  display: block;
+}
+
+.instagram-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-luxury);
+}
+
+.instagram-hover-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(74, 19, 38, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  color: var(--white);
+  font-size: 1.8rem;
+  transition: opacity 0.4s var(--ease-luxury);
+}
+
+.instagram-item:hover img {
+  transform: scale(1.08);
+}
+
+.instagram-item:hover .instagram-hover-overlay {
+  opacity: 1;
+}
+
+
+/* ── 2. Main Footer Columns ────────────────────────────────── */
+.footer-main-content {
+  padding: 6rem 0 5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-columns-grid {
+  display: grid;
+  grid-template-columns: 3.5fr 2fr 2fr 3.5fr;
+  gap: 3.5rem;
+}
+
+/* Brand block */
+.footer-column-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-logo-brand {
+  margin-bottom: 1.5rem;
+}
+
+.footer-logo-brand .logo-text {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+}
+
+.footer-brand-desc {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: rgba(248, 244, 238, 0.7);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  max-width: 320px;
+}
+
+.footer-social-row {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.footer-social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(200, 168, 107, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-gold-light);
+  transition: var(--transition-smooth);
+}
+
+.footer-social-btn:hover {
+  background-color: var(--accent-gold);
+  border-color: var(--accent-gold);
+  color: var(--luxury-burgundy);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(200, 168, 107, 0.2);
+}
+
+/* Column general styles */
+.footer-columns-grid h4 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--white);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.6rem;
+}
+
+.footer-gold-line {
+  width: 40px;
+  height: 1.5px;
+  background-color: var(--accent-gold);
+  margin-bottom: 1.6rem;
+}
+
+.footer-column-links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.footer-column-links ul li a {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: rgba(248, 244, 238, 0.7);
+  transition: var(--transition-fast);
+  display: inline-block;
+}
+
+.footer-column-links ul li a:hover {
+  color: var(--accent-gold);
+  transform: translateX(4px);
+}
+
+/* Contact Column */
+.footer-contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.footer-contact-info li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: rgba(248, 244, 238, 0.7);
+}
+
+.footer-contact-info li .contact-icon {
+  color: var(--accent-gold);
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  margin-top: 0.1rem;
+}
+
+/* Footer Mini newsletter */
+.footer-newsletter-mini {
+  background-color: rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(200, 168, 107, 0.2);
+  padding: 1.2rem;
+  border-radius: 6px;
+  max-width: 320px;
+}
+
+.footer-newsletter-mini p {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent-gold-light);
+  margin-bottom: 0.6rem;
+  font-weight: 500;
+}
+
+.footer-newsletter-mini .mini-form {
+  display: flex;
+  border-bottom: 1.5px solid var(--accent-gold-light);
+  padding-bottom: 0.3rem;
+}
+
+.footer-newsletter-mini .mini-form input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+}
+
+.footer-newsletter-mini .mini-form input::placeholder {
+  color: rgba(248, 244, 238, 0.4);
+}
+
+.footer-newsletter-mini .mini-form button {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--accent-gold);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.footer-newsletter-mini .mini-form button:hover {
+  transform: translateX(3px);
+  color: var(--white);
+}
+
+
+/* ── 3. Bottom Bar ─────────────────────────────────────────── */
+.footer-bottom-bar {
+  background-color: rgba(0, 0, 0, 0.25);
+  border-top: 1.5px solid rgba(200, 168, 107, 0.15);
+  padding: 1.8rem 0;
+}
+
+.bottom-bar-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.bottom-bar-flex p {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: rgba(248, 244, 238, 0.5);
+}
+
+.bottom-bar-links {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.bottom-bar-links a {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: rgba(248, 244, 238, 0.5);
+  transition: var(--transition-fast);
+}
+
+.bottom-bar-links a:hover {
+  color: var(--accent-gold-light);
+}
+
+.bottom-bar-links .dot-sep {
+  color: rgba(200, 168, 107, 0.3);
+  font-size: 0.6rem;
+}
+
+
+/* ── 4. Responsive Media Queries ────────────────────────────── */
+
+@media (max-width: 1200px) {
+  .footer-columns-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+  .footer-brand-desc {
+    max-width: 100%;
+  }
+  .footer-newsletter-mini {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 900px) {
+  .instagram-grid-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .footer-main-content {
+    padding: 4rem 0 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-instagram-section {
+    padding: 3.5rem 0 0;
+  }
+  .footer-columns-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .footer-logo-brand .logo-text {
+    font-size: 2rem;
+  }
+  .footer-gold-line {
+    margin-bottom: 1.2rem;
+  }
+  .bottom-bar-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .instagram-grid-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
