@@ -6,6 +6,7 @@ import GoldenParticles from '../components/GoldenParticles';
 import ScrollReveal from '../components/ScrollReveal';
 import { PaisleyMotif, LotusMotif, MandalaMotif } from '../components/HeritageMotifs';
 import './Home.css';
+import { allProducts } from '../data/products';
 
 const occasions = [
   { id: 'wedding', name: 'Wedding Collection', image: '/images/saree-product-1.png', link: '/shop/wedding' },
@@ -15,14 +16,7 @@ const occasions = [
   { id: 'everyday', name: 'Everyday Elegance', image: '/images/saree-5.jpg', link: '/shop/casual' },
 ];
 
-const featuredProducts = [
-  { id: 1, name: 'Pink & Silver Floral Silk', price: 12500, originalPrice: 15000, image: '/images/saree-product-1.png', fabric: 'Floral Silk', badge: 'Bestseller', badgeType: 'bestseller' },
-  { id: 2, name: 'Traditional Red Banarasi', price: 8500, image: '/images/saree-product-2.png', fabric: 'Banarasi Silk', badge: 'New', badgeType: 'new' },
-  { id: 3, name: 'Kerala Kasavu Silk', price: 18000, originalPrice: 22000, image: '/images/saree-product-3.png', fabric: 'Kasavu Silk', badge: 'Sale', badgeType: 'sale' },
-  { id: 4, name: 'Royal Gold Kanjeevaram', price: 25000, image: '/images/saree-product-4.png', fabric: 'Kanjeevaram Silk' },
-  { id: 9, name: 'Royal Purple Ikat', price: 16500, image: '/images/saree-3.jpg', fabric: 'Ikat Silk', badge: 'Exclusive', badgeType: 'new' },
-  { id: 10, name: 'Imperial Gold Pattern', price: 21000, image: '/images/saree-4.jpg', fabric: 'Zari Silk', badge: 'Premium', badgeType: 'limited' },
-];
+const featuredProducts = allProducts.slice(0, 6);
 
 const Home = () => {
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
@@ -125,7 +119,7 @@ const Home = () => {
             <div className="hero-detail-sign">
               <span className="sign-label">Crafted in Varanasi, Kanchipuram & Paithan</span>
               <span className="sign-divider"></span>
-              <span className="sign-stamp">✦ VASTRAA SIGNATURE</span>
+              <span className="sign-stamp">✦ MANIKYA DRAPES SIGNATURE</span>
             </div>
           </div>
 
@@ -134,7 +128,7 @@ const Home = () => {
             <div className="hero-image-wrapper">
               <img 
                 src="/images/hero-saree.png" 
-                alt="VASTRAA Luxury Silk Saree drape" 
+                alt="MANIKYA DRAPES Luxury Silk Saree drape" 
                 className="hero-main-saree"
                 style={{
                   transform: `translate3d(${mousePos.x}px, ${mousePos.y}px, 0) scale(1.03)`,
@@ -279,7 +273,7 @@ const Home = () => {
 
             <ScrollReveal delay={0.2} direction="left">
               <p className="artisan-spread-text">
-                Every VASTRAA saree is an heirloom woven slowly by hand. We work directly with over two hundred hereditary master weavers in traditional clusters. A single saree takes anywhere between three weeks to six months of meticulous focus.
+                Every MANIKYA DRAPES saree is an heirloom woven slowly by hand. We work directly with over two hundred hereditary master weavers in traditional clusters. A single saree takes anywhere between three weeks to six months of meticulous focus.
               </p>
               <p className="artisan-spread-text">
                 By selecting a handloom classic, you preserve ancient weaving techniques and support families of artisans who have kept this timeless heritage alive for over a thousand years.
@@ -380,7 +374,7 @@ const Home = () => {
             </div>
 
             <span className="section-eyebrow">Join the Atelier</span>
-            <h2 className="newsletter-title">Subscribe to the World of VASTRAA</h2>
+            <h2 className="newsletter-title">Subscribe to the World of Manikya Drapes</h2>
             <p className="newsletter-subtitle">
               Receive private invitations to seasonal trunk shows, notifications of rare single-edition launches, and stories of weaving lineage.
             </p>

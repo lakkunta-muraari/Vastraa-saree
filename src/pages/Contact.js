@@ -61,7 +61,7 @@ const Contact = () => {
                 <FiMail />
                 <div>
                   <span>Email</span>
-                  <p>support@vastraa.in</p>
+                  <p>support@manikyadrapes.in</p>
                 </div>
               </div>
               <div className="info-item">

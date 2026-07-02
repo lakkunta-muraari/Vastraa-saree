@@ -55,7 +55,7 @@ const About = () => {
                 <span className="luxury-divider-icon">✦</span>
               </div>
               <p>
-                Vastraa was born from a deep love for Indian textiles and a desire to 
+                Manikya Drapes was born from a deep love for Indian textiles and a desire to 
                 bring authentic handwoven sarees to every home. What started as a small 
                 family venture in Hyderabad has grown into a trusted name in luxury 
                 Indian wear.

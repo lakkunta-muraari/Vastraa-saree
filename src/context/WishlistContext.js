@@ -7,12 +7,12 @@ export const useWishlist = () => useContext(WishlistContext);
 
 export const WishlistProvider = ({ children }) => {
   const [wishlistItems, setWishlistItems] = useState(() => {
-    const saved = localStorage.getItem('vastraa_wishlist');
+    const saved = localStorage.getItem('manikya_drapes_wishlist');
     return saved ? JSON.parse(saved) : [];
   });
 
   useEffect(() => {
-    localStorage.setItem('vastraa_wishlist', JSON.stringify(wishlistItems));
+    localStorage.setItem('manikya_drapes_wishlist', JSON.stringify(wishlistItems));
   }, [wishlistItems]);
 
   const addToWishlist = (product) => {

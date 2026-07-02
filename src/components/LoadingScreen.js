@@ -66,7 +66,7 @@ const LoadingScreen = ({ onComplete }) => {
 
         {/* Brand name */}
         <h1 className="loading-brand">
-          {'VASTRAA'.split('').map((letter, i) => (
+          {'MANIKYA DRAPES'.split('').map((letter, i) => (
             <span 
               key={i} 
               className="loading-letter"

@@ -47,7 +47,7 @@ const Register = () => {
         >
           <div className="auth-header">
             <h1>Create Account</h1>
-            <p>Join the Vastraa family today</p>
+            <p>Join the Manikya Drapes family today</p>
           </div>
 
           <form onSubmit={handleSubmit} className="auth-form">

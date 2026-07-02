@@ -24,12 +24,12 @@ const Footer = () => {
         <div className="instagram-header">
           <span className="inst-eyebrow">Atelier Lifestyle</span>
           <h3>Tales of the Weave on Instagram</h3>
-          <a href="https://instagram.com/vastraa.heritage" target="_blank" rel="noopener noreferrer" className="inst-handle">@vastraa.heritage</a>
+          <a href="https://instagram.com/manikyadrapes.heritage" target="_blank" rel="noopener noreferrer" className="inst-handle">@manikyadrapes.heritage</a>
         </div>
         <div className="instagram-grid-row">
           {instagramGallery.map((item) => (
-            <a key={item.id} href="https://instagram.com/vastraa.heritage" target="_blank" rel="noopener noreferrer" className="instagram-item">
-              <img src={item.image} alt={`VASTRAA Saree collection ${item.id}`} loading="lazy" />
+            <a key={item.id} href="https://instagram.com/manikyadrapes.heritage" target="_blank" rel="noopener noreferrer" className="instagram-item">
+              <img src={item.image} alt={`MANIKYA DRAPES Saree collection ${item.id}`} loading="lazy" />
               <div className="instagram-hover-overlay">
                 <FiInstagram />
               </div>
@@ -45,7 +45,7 @@ const Footer = () => {
             {/* Column 1: Brand & Atelier Pitch */}
             <div className="footer-column-brand">
               <div className="footer-logo-brand">
-                <span className="logo-text gold-shimmer">VASTRAA</span>
+                <span className="logo-text gold-shimmer">MANIKYA DRAPES</span>
               </div>
               <p className="footer-brand-desc">
                 The Heritage of Indian Masterpieces. Woven slowly by master weavers to preserve century-old artistic lineages in pure silk and precious zari threads.
@@ -90,7 +90,7 @@ const Footer = () => {
               <ul className="footer-contact-info">
                 <li>
                   <FiMail className="contact-icon" />
-                  <span>concierge@vastraa.in</span>
+                  <span>concierge@manikyadrapes.in</span>
                 </li>
                 <li>
                   <FiPhone className="contact-icon" />
@@ -120,7 +120,7 @@ const Footer = () => {
       <div className="footer-bottom-bar">
         <div className="container">
           <div className="bottom-bar-flex">
-            <p>© 2026 VASTRAA Heritage. All rights reserved.</p>
+            <p>© 2026 Manikya Drapes Heritage. All rights reserved.</p>
             <div className="bottom-bar-links">
               <a href="#privacy">Privacy Policy</a>
               <span className="dot-sep">•</span>

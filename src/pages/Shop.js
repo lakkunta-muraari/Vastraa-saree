@@ -5,18 +5,7 @@ import { FiFilter, FiGrid, FiList, FiChevronDown, FiX } from 'react-icons/fi';
 import ProductCard from '../components/ProductCard';
 import './Shop.css';
 
-const allProducts = [
-  { id: 1, name: 'Pink & Silver Floral Silk', price: 12500, originalPrice: 15000, image: '/images/saree-product-1.png', fabric: 'Floral Silk', category: 'silk', occasion: 'wedding', badge: 'Bestseller', badgeType: 'bestseller' },
-  { id: 2, name: 'Traditional Red Banarasi', price: 8500, image: '/images/saree-product-2.png', fabric: 'Banarasi Silk', category: 'banarasi', occasion: 'festivals', badge: 'New', badgeType: 'new' },
-  { id: 3, name: 'Kerala Kasavu Silk', price: 18000, originalPrice: 22000, image: '/images/saree-product-3.png', fabric: 'Kasavu Silk', category: 'kasavu', occasion: 'party', badge: 'Sale', badgeType: 'sale' },
-  { id: 4, name: 'Royal Gold Kanjeevaram', price: 25000, image: '/images/saree-product-4.png', fabric: 'Kanjeevaram Silk', category: 'kanjeevaram', occasion: 'wedding' },
-  { id: 5, name: 'Midnight Gold Silk', price: 15000, image: '/images/saree-5.jpg', fabric: 'Kanjeevaram', category: 'kanjeevaram', occasion: 'bridal', badge: 'Limited', badgeType: 'limited' },
-  { id: 6, name: 'Blush Pink Silk', price: 11000, image: '/images/saree-6.jpg', fabric: 'Floral Silk', category: 'silk', occasion: 'casual' },
-  { id: 7, name: 'Ruby Red Banarasi', price: 7200, image: '/images/saree-7.jpg', fabric: 'Banarasi Silk', category: 'banarasi', occasion: 'festivals', badge: 'New', badgeType: 'new' },
-  { id: 8, name: 'Ivory Gold Kasavu', price: 13500, image: '/images/saree-8.jpg', fabric: 'Kasavu Silk', category: 'kasavu', occasion: 'casual' },
-  { id: 9, name: 'Royal Purple Ikat', price: 16500, image: '/images/saree-3.jpg', fabric: 'Ikat Silk', category: 'ikat', occasion: 'party', badge: 'Exclusive', badgeType: 'new' },
-  { id: 10, name: 'Imperial Gold Pattern', price: 21000, image: '/images/saree-4.jpg', fabric: 'Zari Silk', category: 'bridal', occasion: 'wedding', badge: 'Premium', badgeType: 'limited' },
-];
+import { allProducts } from '../data/products';
 
 const Shop = () => {
   const { category } = useParams();

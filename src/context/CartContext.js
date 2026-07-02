@@ -7,12 +7,12 @@ export const useCart = () => useContext(CartContext);
 
 export const CartProvider = ({ children }) => {
   const [cartItems, setCartItems] = useState(() => {
-    const saved = localStorage.getItem('vastraa_cart');
+    const saved = localStorage.getItem('manikya_drapes_cart');
     return saved ? JSON.parse(saved) : [];
   });
 
   useEffect(() => {
-    localStorage.setItem('vastraa_cart', JSON.stringify(cartItems));
+    localStorage.setItem('manikya_drapes_cart', JSON.stringify(cartItems));
   }, [cartItems]);
 
   const addToCart = (product, quantity = 1) => {

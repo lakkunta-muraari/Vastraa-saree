@@ -1,4 +1,4 @@
-// Firebase Configuration - Vastraa
+// Firebase Configuration - Manikya Drapes
 import { initializeApp } from 'firebase/app';
 import { getAuth, GoogleAuthProvider } from 'firebase/auth';
 import { getDatabase } from 'firebase/database';

@@ -22,7 +22,7 @@ export const AuthProvider = ({ children }) => {
   const login = async (email, password) => {
     try {
       await signInWithEmailAndPassword(auth, email, password);
-      toast.success('Welcome back to Vastraa!');
+      toast.success('Welcome back to Manikya Drapes!');
       return true;
     } catch (error) {
       toast.error(error.message);
@@ -33,7 +33,7 @@ export const AuthProvider = ({ children }) => {
   const loginWithGoogle = async () => {
     try {
       await signInWithPopup(auth, googleProvider);
-      toast.success('Welcome to Vastraa!');
+      toast.success('Welcome to Manikya Drapes!');
       return true;
     } catch (error) {
       toast.error(error.message);
@@ -45,7 +45,7 @@ export const AuthProvider = ({ children }) => {
     try {
       const { user } = await createUserWithEmailAndPassword(auth, email, password);
       await updateProfile(user, { displayName });
-      toast.success('Welcome to Vastraa! Account created successfully.');
+      toast.success('Welcome to Manikya Drapes! Account created successfully.');
       return true;
     } catch (error) {
       toast.error(error.message);

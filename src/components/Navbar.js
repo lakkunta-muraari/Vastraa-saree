@@ -108,7 +108,7 @@ const Navbar = () => {
               </svg>
             </div>
             <div className="logo-text-group">
-              <span className="logo-title">VASTRAA</span>
+              <span className="logo-title">MANIKYA DRAPES</span>
               <span className="logo-subtitle">WOVEN WITH HERITAGE</span>
             </div>
           </Link>
